@@ -19,7 +19,7 @@
 
 # 👋 ¡Hola! Soy **LittleDemon420**
 
-### 💻 Estudiante de **1º de Sistemas Microinformáticos y Redes**
+### 💻 Estudiante de **2º de Sistemas Microinformáticos y Redes**
 
 ### 🚀 Siempre aprendiendo, siempre construyendo.
 
