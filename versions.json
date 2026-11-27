@@ -1,18 +1,20 @@
 {
   "suite": "Little Suite",
   "owner": "LittleDemon420",
-  "websiteUrl": "https://github.com/LittleDemon420",
-  "updatedAt": "2026-11-27T10:54:00Z",
+  "websiteUrl": "https://square-union-8bc2.littleldemon420.workers.dev",
+  "updatedAt": "2026-11-27T20:01:00Z",
   "apps": {
     "littlegallery": {
       "name": "LittleGallery",
       "type": "App",
-      "version": "1.24.1",
+      "version": "3.0.0",
       "windowsVersion": "1.24.1",
-      "androidVersion": "2.4.4",
+      "androidVersion": "2.4.5",
+      "windowsSha256": "aef08f50a84dc663d137a674596d454a9fa752cc438de4eb7971ffc7458a8332",
+      "androidSha256": "7cee538666bf0d622fd14a03a4223bf3635213abb940403a78ff0da0471439a9",
       "pageUrl": "#descargas/littlegallery",
       "repoUrl": "https://github.com/LittleDemon420/LittleGallery",
-      "changelog": "Versión v1.24.1 (Windows) / v2.4.4 (Android) Open Source de LittleGallery."
+      "changelog": "Versión v3.0.0 (Windows v1.24.1 / Android v2.4.5) con sistema de detección de actualizaciones."
     },
     "littleshortcut": {
       "name": "LittleShortcut",
