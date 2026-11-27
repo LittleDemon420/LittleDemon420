@@ -1,0 +1,74 @@
+{
+  "suite": "Little Suite",
+  "owner": "LittleDemon420",
+  "websiteUrl": "https://github.com/LittleDemon420",
+  "updatedAt": "2026-11-27T10:54:00Z",
+  "apps": {
+    "littlegallery": {
+      "name": "LittleGallery",
+      "type": "App",
+      "version": "1.24.1",
+      "windowsVersion": "1.24.1",
+      "androidVersion": "2.4.4",
+      "pageUrl": "#descargas/littlegallery",
+      "repoUrl": "https://github.com/LittleDemon420/LittleGallery",
+      "changelog": "Versión v1.24.1 (Windows) / v2.4.4 (Android) Open Source de LittleGallery."
+    },
+    "littleshortcut": {
+      "name": "LittleShortcut",
+      "type": "App",
+      "version": "1.6.5",
+      "pageUrl": "#descargas/littleshortcut",
+      "repoUrl": "https://github.com/LittleDemon420/LittleShortcut",
+      "changelog": "Lanzamiento oficial Open Source de LittleShortcut v1.6.5."
+    },
+    "little-docker-manager": {
+      "name": "Little Docker Manager",
+      "type": "Script",
+      "version": "5.2.4",
+      "pageUrl": "#descargas/little-docker-manager",
+      "repoUrl": "https://github.com/LittleDemon420/Little-Docker-Manager-V5",
+      "changelog": "Panel interactivo en Batch v5.2.4 Pro Edition para Docker Desktop en Windows."
+    },
+    "little-converter-ultimate": {
+      "name": "Little Converter Ultimate",
+      "type": "App Web",
+      "version": "4",
+      "pageUrl": "#descargas/little-converter-ultimate",
+      "repoUrl": "https://github.com/LittleDemon420/Little-Converter-Ultimate-v4",
+      "changelog": "Interfaz web Glassmorphism v4 para conversión rápida de archivos e imágenes."
+    },
+    "little-vmware-manager": {
+      "name": "Little VMware Manager",
+      "type": "Script",
+      "version": "9.5",
+      "pageUrl": "#descargas/little-vmware-manager",
+      "repoUrl": "https://github.com/LittleDemon420/Little-VMware-Manager",
+      "changelog": "Control automatizado v9.5 (incluye v8) para VMware Workstation en Windows."
+    },
+    "little-update-tool": {
+      "name": "Little Update Tool",
+      "type": "Script",
+      "version": "5",
+      "pageUrl": "#descargas/little-update-tool",
+      "repoUrl": "https://github.com/LittleDemon420/LittleUpdate-Tool_V5",
+      "changelog": "Panel interactivo en Bash V5 para actualización y reparación de Kali Linux."
+    },
+    "little-nmap-tool": {
+      "name": "Little Nmap Tool",
+      "type": "Script",
+      "version": "5",
+      "pageUrl": "#descargas/little-nmap-tool",
+      "repoUrl": "https://github.com/LittleDemon420/LittleNmap-tool_V5.sh",
+      "changelog": "Automatización de escaneos frecuentes de Nmap V5 mediante menú interactivo."
+    },
+    "little-multi-tool": {
+      "name": "Little Multi-Tool",
+      "type": "Script",
+      "version": "10",
+      "pageUrl": "#descargas/little-multi-tool",
+      "repoUrl": "https://github.com/LittleDemon420/Little_Multi-tool.V10",
+      "changelog": "Suite todo-en-uno TUI V10 para administración, diagnóstico y auditoría en Kali GNU/Linux."
+    }
+  }
+}
