@@ -8,7 +8,11 @@
 
 <img src="https://komarev.com/ghpvc/?username=LittleDemon420&label=Visitas&color=0e75b6&style=for-the-badge"/>
 
-[![Web Oficial - Little Suite](https://img.shields.io/badge/WEB_OFICIAL-LITTLE_SUITE-7C3AED?style=for-the-badge&logo=cloudflare&logoColor=white)](https://square-union-8bc2.littleldemon420.workers.dev/)
+<p align="center">
+  <a href="https://square-union-8bc2.littleldemon420.workers.dev/" target="_blank">
+    <img src="https://raw.githubusercontent.com/LittleDemon420/LittleDemon420/main/assets/little-suite-btn.svg" alt="Visitar Little Suite - Web Oficial" width="460" />
+  </a>
+</p>
 
 </div>
 
