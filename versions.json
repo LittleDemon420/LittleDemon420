@@ -2,8 +2,19 @@
   "suite": "Little Suite",
   "owner": "LittleDemon420",
   "websiteUrl": "https://square-union-8bc2.littleldemon420.workers.dev",
-  "updatedAt": "2026-11-27T20:01:00Z",
+  "updatedAt": "2026-12-17T18:39:00Z",
   "apps": {
+    "littleswitcher-antigravity": {
+      "name": "Antigravity Switcher 2.0",
+      "type": "App",
+      "version": "8.0.0",
+      "windowsVersion": "8.0.0",
+      "downloadUrl": "https://www.mediafire.com/file/0cvzhcybicm65iw/AntigravitySwitcher_2.0_%2528Rust%2529.zip/file",
+      "windowsUrl": "https://www.mediafire.com/file/0cvzhcybicm65iw/AntigravitySwitcher_2.0_%2528Rust%2529.zip/file",
+      "pageUrl": "#descargas/littleswitcher-antigravity",
+      "repoUrl": "https://github.com/LittleDemon420/LittleSwitcherAntigravity",
+      "changelog": "Antigravity Switcher 2.0 (v8.0.0): Rediseño Sidebar + Bento Glassmorphic, cuotas reales en vivo (5h y semanal para Gemini y Claude/GPT), backup cifrado AES-256, modo cristal, temas, OAuth renovable y compatibilidad 100% con las cuentas de v1.0 (v7.0.0)."
+    },
     "littlegallery": {
       "name": "LittleGallery",
       "type": "App",
